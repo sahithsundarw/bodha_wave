@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🎙️ Research Reimagined – The AI Research Co-Host
 
 Transform any academic paper into an engaging, interactive, multi-perspective podcast experience powered by Claude AI.
@@ -124,6 +123,3 @@ vercel --env ANTHROPIC_API_KEY=your_key_here
 ---
 
 Built with ❤️ for the AI hackathon. *Research should be accessible, engaging, and alive.*
-=======
-# Pettu
->>>>>>> 39fe2af7d8b4135ac699aac5e5890bf4beebd3fd
